@@ -32,12 +32,12 @@ Instead of manually running separate staging commands and typing repetitive comm
   
 #### Option 1: One-Line Install (Recommended)
 ```bash
-curl -fsSL [https://raw.githubusercontent.com/](https://raw.githubusercontent.com/)<YOUR_USER>/<YOUR_REPO>/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/kay-099/gcommit/refs/heads/main/install.sh | bash
 ```
   
 #### Option 2: Clone & Install Locally
 ```Bash
-git clone [https://github.com/](https://github.com/)kay-099/gcommit.git
+git clone https://github.com/kay-099/gcommit.git
 cd gcommit
 ./install.sh
 ```
@@ -45,7 +45,7 @@ cd gcommit
 #### Option 3: Manual Download
 ```shell
 mkdir -p ~/.local/bin
-curl -fsSL [https://raw.githubusercontent.com/](https://raw.githubusercontent.com/)kay-099/gcommit/refs/heads/main/gcommit.sh -o ~/.local/bin/gcommit
+curl -fsSL https://raw.githubusercontent.com/kay-099/gcommit/refs/heads/main/gcommit.sh -o ~/.local/bin/gcommit
 chmod +x ~/.local/bin/gcommit
 ```
 
